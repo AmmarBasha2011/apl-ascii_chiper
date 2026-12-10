@@ -3,7 +3,7 @@
  "package": "ascii_chiper",
  "version": "1.0.0",
  "title": "مكتبة ascii_chiper للغة APL",
- "description": "مكتبة ascii_chiper للغة APL. كلمات عربية للغة APL تلف حزمة ascii_chiper.",
+ "description": "تشفير النصوص والأرقام والقواميس وفكّها بأسماء عربية: فحص أنواع المدخلات ومعالجتها.",
  "entry": "ascii_chiper_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
